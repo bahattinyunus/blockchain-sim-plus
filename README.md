@@ -1,8 +1,5 @@
 # 🌐 Blockchain Sim+ (Elite Edition)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Blockchain Sim+ Banner](Screenshots/banner.png)
 
 > **"Kodla Öğren, Simülasyonla Keşfet."**
